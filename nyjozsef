@@ -1,0 +1,1306 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Nyircsák József - Natural Bodybuilding, személyi edzés, online coaching, életmód- és versenyfelkészítés." />
+  <title>Nyircsák József | Natural Strength</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Modern, jól olvasható páros -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__badge">Natural • Science-based • No BS</span>
+      <div class="topbar__links">
+        <a href="#programok">Programok</a>
+        <a href="#eredmenyek">Eredmények</a>
+        <a href="#kapcsolat">Kapcsolat</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#">
+        <span class="brand__mark">NS</span>
+        <span class="brand__text">
+          <strong>Natural Strength</strong>
+          <small>by Nyircsák József</small>
+        </span>
+      </a>
+
+      <button class="nav__toggle" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="navMenu" class="nav__menu">
+        <a href="#rolam">Rólam</a>
+        <a href="#programok">Szolgáltatások</a>
+        <a href="#transzformacio">Átalakulások</a>
+        <a href="#arak">Árak</a>
+        <a href="#kapcsolat" class="btn btn--small">Időpont / Jelentkezés</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Natural bodybuilding • Online coaching • Személyi edzés</p>
+          <h1>Építsünk <span class="gold">tiszta</span> erőt. <br/>Okosan. Következetesen.</h1>
+          <p class="hero__lead">
+            Tudományos alapú edzés- és étrendtervezés, versenyfelkészítés és életmódváltás
+            naturál szemlélettel. Cél: forma, teljesítmény, hosszú távú egészség.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn" href="#arak">Programok & árak</a>
+            <a class="btn btn--ghost" href="#kapcsolat">Ingyenes rövid konzultáció</a>
+          </div>
+
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>10+ év</strong>
+              <span>coaching tapasztalat</span>
+            </div>
+            <div class="stat">
+              <strong>Natural</strong>
+              <span>100% tiszta szemlélet</span>
+            </div>
+            <div class="stat">
+              <strong>Online + élő</strong>
+              <span>rugalmas együttműködés</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <!-- Cseréld saját képre -->
+          <div class="hero__image" role="img" aria-label="Nyircsák József edzés közben"></div>
+          <div class="hero__card">
+            <div class="hero__card-row">
+              <span class="dot"></span>
+              <span>Periodizált edzéstervezés</span>
+            </div>
+            <div class="hero__card-row">
+              <span class="dot"></span>
+              <span>Heti check-in + korrekciók</span>
+            </div>
+            <div class="hero__card-row">
+              <span class="dot"></span>
+              <span>Makrók, bevásárlólista, receptek</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__glow"></div>
+    </section>
+
+    <!-- Trust strip -->
+    <section class="trust">
+      <div class="container trust__inner">
+        <span>Fókusz: naturál versenyforma</span>
+        <span>Testösszetétel optimalizálás</span>
+        <span>Erő + esztétika</span>
+        <span>Fenntartható életmód</span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="rolam" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Rólam röviden</h2>
+          <p class="muted">
+            <strong>Nyircsák József</strong> vagyok, natural bodybuilding versenyző és személyi edző.
+            A célom, hogy a vendégeim ne csak rövid távon legyenek jobbak, hanem
+            olyan rendszert kapjanak, ami éveken át működik.
+          </p>
+          <ul class="checklist">
+            <li>Individuális edzésprogramok (kezdőtől haladóig)</li>
+            <li>Testre szabott étrend és makró-stratégia</li>
+            <li>Versenyfelkészítés naturál vonalon</li>
+            <li>Mentális támogatás, check-in rendszer</li>
+          </ul>
+          <div class="inline-cta">
+            <a class="btn btn--ghost" href="#kapcsolat">Írj rám</a>
+          </div>
+        </div>
+
+        <div class="about__panel">
+          <div class="about__badge">Saját módszer</div>
+          <h3>„Tiszta módszer, tiszta erő”</h3>
+          <p class="muted">
+            A programjaim alapja: progresszív túlterhelés, okos volumenkezelés,
+            reális kalória- és makrómenedzsment, valamint következetes visszajelzés.
+          </p>
+          <div class="about__metrics">
+            <div>
+              <strong>3 pillér</strong>
+              <span>Edzés • Táplálkozás • Regeneráció</span>
+            </div>
+            <div>
+              <strong>Folyamat</strong>
+              <span>Mérés • Tervezés • Korrekció</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="programok" class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Szolgáltatások</h2>
+          <p class="muted">Válassz a célodhoz illő együttműködési formát.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Online coaching</h3>
+            <p class="muted">
+              Teljes edzés + étrend rendszer, heti check-in, folyamatos finomhangolás.
+            </p>
+            <ul class="mini">
+              <li>Makrók és étkezési sablonok</li>
+              <li>Progresszív edzésblokkok</li>
+              <li>Videós technikai feedback</li>
+            </ul>
+            <a class="text-link" href="#arak">Árak →</a>
+          </article>
+
+          <article class="card">
+            <h3>Személyi edzés</h3>
+            <p class="muted">
+              Precíz technika, maximalizált izommunka, biztonság és motiváció a teremben.
+            </p>
+            <ul class="mini">
+              <li>Teljes körű felmérés</li>
+              <li>Gyakorlat-specifikus korrekció</li>
+              <li>Edzésen túli iránymutatás</li>
+            </ul>
+            <a class="text-link" href="#kapcsolat">Érdeklődöm →</a>
+          </article>
+
+          <article class="card">
+            <h3>Versenyfelkészítés</h3>
+            <p class="muted">
+              Naturál színpadforma, periodizált felépítés, csúcsforma menedzsment.
+            </p>
+            <ul class="mini">
+              <li>Fázisokra bontott prep</li>
+              <li>Posing alapok</li>
+              <li>Peak week stratégia</li>
+            </ul>
+            <a class="text-link" href="#kapcsolat">Konzultáció →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transformations -->
+    <section id="transzformacio" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Átalakulások</h2>
+          <p class="muted">
+            Ide jöhetnek előtte-utána képek, rövid sztorik és mérőszámok.
+          </p>
+        </div>
+
+        <div class="transforms">
+          <div class="transform">
+            <div class="transform__img placeholder">
+              <span>Előtte/Utána #1</span>
+            </div>
+            <div class="transform__text">
+              <strong>-8 kg</strong>
+              <span>12 hét alatt • erő megtartás</span>
+            </div>
+          </div>
+
+          <div class="transform">
+            <div class="transform__img placeholder">
+              <span>Előtte/Utána #2</span>
+            </div>
+            <div class="transform__text">
+              <strong>+3 kg izomtömeg</strong>
+              <span>okos tömegelés • naturál</span>
+            </div>
+          </div>
+
+          <div class="transform">
+            <div class="transform__img placeholder">
+              <span>Előtte/Utána #3</span>
+            </div>
+            <div class="transform__text">
+              <strong>Színpadforma</strong>
+              <span>verseny prep • csúcsidőzítés</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results / Achievements -->
+    <section id="eredmenyek" class="section section--alt">
+      <div class="container grid-2">
+        <div>
+          <h2>Eredmények & hitelesség</h2>
+          <p class="muted">
+            Itt tudod felsorolni a legfontosabb címeket és mérföldköveket
+            (IFBB / NPC naturál releváns formában, ahogy szeretnéd kommunikálni).
+          </p>
+          <ul class="timeline">
+            <li>
+              <span class="t-dot"></span>
+              <div>
+                <strong>Többszörös magyar bajnok</strong>
+                <small>naturál kategóriák</small>
+              </div>
+            </li>
+            <li>
+              <span class="t-dot"></span>
+              <div>
+                <strong>Nemzetközi dobogók</strong>
+                <small>Európa / világszintű mezőny</small>
+              </div>
+            </li>
+            <li>
+              <span class="t-dot"></span>
+              <div>
+                <strong>Év legeredményesebb testépítője</strong>
+                <small>több egymást követő év</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="quote">
+          <p>
+            „A forma nem szerencse. A forma rendszer.”
+          </p>
+          <span class="muted">— coaching filozófia</span>
+          <div class="quote__bar"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="arak" class="section">
+      <div class="container">
+        <div class="section__head">
+          <h2>Árak</h2>
+          <p class="muted">Árazás mintapélda — cseréld a saját csomagjaidra.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="price">
+            <div class="price__head">
+              <h3>Start Online</h3>
+              <p class="muted">Kezdőknek és újrakezdőknek</p>
+            </div>
+            <div class="price__value">
+              <span class="currency">Ft</span>
+              <span class="amount">—</span>
+              <span class="period">/ hó</span>
+            </div>
+            <ul>
+              <li>Edzésprogram 4-6 hétre</li>
+              <li>Makrók + étkezési keret</li>
+              <li>Havi 1 check-in</li>
+            </ul>
+            <a class="btn btn--ghost" href="#kapcsolat">Érdekel</a>
+          </article>
+
+          <article class="price price--featured">
+            <div class="badge">Legnépszerűbb</div>
+            <div class="price__head">
+              <h3>Pro Online</h3>
+              <p class="muted">Komoly fejlődés, heti kontroll</p>
+            </div>
+            <div class="price__value">
+              <span class="currency">Ft</span>
+              <span class="amount">—</span>
+              <span class="period">/ hó</span>
+            </div>
+            <ul>
+              <li>Periodizált edzésblokkok</li>
+              <li>Részletes étrend / rugalmas opciók</li>
+              <li>Heti check-in + korrekció</li>
+              <li>Technikai videóelemzés</li>
+            </ul>
+            <a class="btn" href="#kapcsolat">Jelentkezem</a>
+          </article>
+
+          <article class="price">
+            <div class="price__head">
+              <h3>Contest Prep</h3>
+              <p class="muted">Naturál versenyfelkészítés</p>
+            </div>
+            <div class="price__value">
+              <span class="currency">Ft</span>
+              <span class="amount">—</span>
+              <span class="period">/ hó</span>
+            </div>
+            <ul>
+              <li>Teljes prep-stratégia</li>
+              <li>Posing iránymutatás</li>
+              <li>Fokozott kontroll</li>
+              <li>Peak week terv</li>
+            </ul>
+            <a class="btn btn--ghost" href="#kapcsolat">Konzultáció</a>
+          </article>
+        </div>
+
+        <p class="muted tiny center">
+          Tipp: ha szeretnéd, beírom ide a konkrét áraidaidat és csomagneveidet,
+          a magyar + angol verziót is megcsinálom.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="kapcsolat" class="section section--alt">
+      <div class="container grid-2">
+        <div>
+          <h2>Kapcsolat</h2>
+          <p class="muted">
+            Írj üzenetet, és küldök egy rövid kérdőívet, hogy a céljaidhoz
+            pontosan illeszkedő programot kapj.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <strong>Email</strong>
+              <span class="muted">ide@majd.teheted.hu</span>
+            </div>
+            <div class="contact-card">
+              <strong>Instagram</strong>
+              <span class="muted">@naturalstrength</span>
+            </div>
+            <div class="contact-card">
+              <strong>Helyszín</strong>
+              <span class="muted">Budapest • (terem megnevezése)</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="form" onsubmit="return false;">
+          <label>
+            Név
+            <input type="text" name="name" placeholder="Teljes neved" autocomplete="name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="email@pelda.hu" autocomplete="email" />
+          </label>
+          <label>
+            Célod röviden
+            <select name="goal">
+              <option value="">Válassz</option>
+              <option>Fogyás / szálkásítás</option>
+              <option>Izomtömeg növelés</option>
+              <option>Erőfejlesztés</option>
+              <option>Versenyfelkészítés</option>
+              <option>Általános életmódváltás</option>
+            </select>
+          </label>
+          <label>
+            Üzenet
+            <textarea name="message" rows="5" placeholder="Kor, edzésmúlt, sérülés, időbeosztás, célidőpont..."></textarea>
+          </label>
+
+          <button class="btn" id="fakeSubmit">Üzenet előkészítése</button>
+          <p class="tiny muted">
+            Ez a demó űrlap még nem küld emailt. Ha szeretnéd,
+            adok hozzá működő Netlify/Formspree megoldást.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark">NS</span>
+        <div>
+          <strong>Natural Strength</strong>
+          <small class="muted">by Nyircsák József</small>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <a href="#rolam">Rólam</a>
+        <a href="#programok">Szolgáltatások</a>
+        <a href="#arak">Árak</a>
+        <a href="#kapcsolat">Kapcsolat</a>
+      </div>
+
+      <div class="footer__legal muted">
+        <span>© <span id="year"></span> Minden jog fenntartva.</span>
+        <span>Adatkezelés • ÁSZF (opcionális)</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Vissza a tetejére">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+Te küldted
+:root{
+  --bg: #07080a;
+  --bg-2: #0c0f14;
+  --panel: #0e1219;
+  --text: #f5f6f7;
+  --muted: #b9c0cc;
+  --gold: #d9b25f;
+  --gold-2: #b8903b;
+  --border: rgba(255,255,255,0.08);
+  --shadow: 0 10px 35px rgba(0,0,0,0.45);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --focus: 0 0 0 3px rgba(217,178,95,0.25);
+}
+
+*,
+*::before,
+*::after{ box-sizing: border-box; }
+
+html{ scroll-behavior: smooth; }
+
+body{
+  margin: 0;
+  background: radial-gradient(1200px 600px at 10% -10%, rgba(217,178,95,0.08), transparent 60%),
+              radial-gradient(1200px 600px at 90% 10%, rgba(217,178,95,0.06), transparent 60%),
+              var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.55;
+}
+
+img{ max-width: 100%; display:block; }
+
+.container{
+  width: min(1140px, 92vw);
+  margin: 0 auto;
+}
+
+/* Topbar */
+.topbar{
+  background: rgba(255,255,255,0.03);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  backdrop-filter: blur(10px);
+}
+.topbar__inner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  gap: 10px;
+}
+.topbar__badge{
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.topbar__links{
+  display: flex; gap: 14px;
+}
+.topbar__links a{
+  font-size: 12px; color: var(--muted); text-decoration: none;
+}
+.topbar__links a:hover{ color: var(--text); }
+
+/* Navbar */
+.nav{
+  position: sticky;
+  top: 33px; /* topbar magasság után */
+  z-index: 25;
+  background: linear-gradient(to bottom, rgba(7,8,10,0.95), rgba(7,8,10,0.6));
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.nav__inner{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 14px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap: 12px;
+  text-decoration:none;
+  color: var(--text);
+}
+.brand__mark{
+  width: 40px; height: 40px;
+  border-radius: 12px;
+  display:grid; place-items:center;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  background:
+    linear-gradient(135deg, rgba(217,178,95,0.22), rgba(217,178,95,0.05)),
+    var(--panel);
+  border: 1px solid rgba(217,178,95,0.35);
+  color: var(--gold);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.03);
+}
+.brand__text strong{
+  font-family: Montserrat, Inter, sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: 0.02em;
+  display:block;
+}
+.brand__text small{
+  display:block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: -2px;
+}
+
+/* Desktop menu */
+.nav__menu{
+  display:flex;
+  align-items:center;
+  gap: 18px;
+}
+.nav__menu a{
+  color: var(--muted);
+  text-decoration:none;
+  font-size: 14px;
+  font-weight: 500;
+}
+.nav__menu a:hover{ color: var(--text); }
+
+/* Burger */
+.nav__toggle{
+  display:none;
+  width: 42px; height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.02);
+  cursor:pointer;
+}
+.nav__toggle span{
+  display:block;
+  width: 18px; height: 2px;
+  background: var(--text);
+  margin: 4px auto;
+  border-radius: 2px;
+  transition: transform .2s ease, opacity .2s ease;
+}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration:none;
+  color: #0b0c0f;
+  background: linear-gradient(135deg, var(--gold), var(--gold-2));
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: var(--shadow);
+  transition: transform .15s ease, filter .15s ease, box-shadow .15s ease;
+}
+.btn:hover{ transform: translateY(-1px); filter: brightness(1.05); }
+.btn:focus{ outline: none; box-shadow: var(--focus); }
+
+.btn--ghost{
+  background: rgba(255,255,255,0.02);
+  color: var(--text);
+  border: 1px solid rgba(217,178,95,0.35);
+  box-shadow: none;
+}
+.btn--ghost:hover{
+  background: rgba(217,178,95,0.08);
+}
+
+.btn--small{
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+/* Hero */
+.hero{
+  position: relative;
+  padding: 64px 0 40px;
+  overflow: hidden;
+}
+.hero__grid{
+  display:grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 42px;
+  align-items:center;
+}
+.eyebrow{
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 11px;
+  margin: 0 0 10px;
+}
+.hero h1{
+  font-family: Montserrat, Inter, sans-serif;
+  font-size: clamp(28px, 3.2vw, 44px);
+  line-height: 1.08;
+  margin: 0 0 14px;
+}
+.gold{ color: var(--gold); }
+
+.hero__lead{
+  color: var(--muted);
+  font-size: 16px;
+  margin: 0 0 22px;
+}
+
+.hero__cta{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.hero__stats{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 12px;
+}
+.stat{
+  background: linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border: 1px solid var(--border);
+  padding: 14px 14px;
+  border-radius: var(--radius-sm);
+}
+.stat strong{
+  display:block;
+  font-size: 18px;
+  font-family: Montserrat, Inter, sans-serif;
+}
+.stat span{
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Hero visual */
+.hero__visual{
+  position: relative;
+  min-height: 420px;
+}
+.hero__image{
+  height: 420px;
+  border-radius: var(--radius);
+  background:
+    linear-gradient(180deg, rgba(7,8,10,0.1), rgba(7,8,10,0.9)),
+    url("assets/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: var(--shadow);
+}
+.hero__card{
+  position: absolute;
+  right: -8px;
+  bottom: -14px;
+  width: min(320px, 85%);
+  background: linear-gradient(135deg, rgba(217,178,95,0.08), rgba(255,255,255,0.02)), var(--panel);
+  border: 1px solid rgba(217,178,95,0.28);
+  border-radius: var(--radius);
+  padding: 18px 18px;
+  box-shadow: var(--shadow);
+}
+.hero__card-row{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 13px;
+  color: var(--muted);
+  border-bottom: 1px dashed rgba(255,255,255,0.06);
+}
+.hero__card-row:last-child{ border-bottom: 0; }
+.dot{
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 3px rgba(217,178,95,0.18);
+}
+
+.hero__glow{
+  position:absolute;
+  inset: -20% -10% auto -10%;
+  height: 420px;
+  background:
+    radial-gradient(420px 220px at 25% 30%, rgba(217,178,95,0.18), transparent 60%),
+    radial-gradient(480px 260px at 75% 40%, rgba(217,178,95,0.12), transparent 60%);
+  pointer-events:none;
+}
+
+/* Trust strip */
+.trust{
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: rgba(255,255,255,0.02);
+}
+.trust__inner{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  padding: 14px 0;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+/* Sections */
+.section{
+  padding: 64px 0;
+}
+.section--alt{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent 30%, rgba(255,255,255,0.02));
+}
+.section__head{
+  text-align:center;
+  margin-bottom: 28px;
+}
+.section__head h2{
+  font-family: Montserrat, Inter, sans-serif;
+  font-size: clamp(22px, 2.4vw, 32px);
+  margin: 0 0 8px;
+}
+
+.muted{ color: var(--muted); }
+.tiny{ font-size: 11px; }
+.center{ text-align:center; }
+
+/* Grid helpers */
+.grid-2{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* About panel */
+.about__panel{
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: var(--shadow);
+}
+.about__badge{
+  display:inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid rgba(217,178,95,0.35);
+  background: rgba(217,178,95,0.08);
+  margin-bottom: 10px;
+}
+.about__panel h3{
+  margin: 0 0 8px;
+  font-family: Montserrat, Inter, sans-serif;
+}
+.about__metrics{
+  display:grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+.about__metrics strong{ display:block; }
+.about__metrics span{ font-size: 12px; color: var(--muted); }
+
+/* Lists */
+.checklist{
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
+.checklist li{
+  position: relative;
+  padding-left: 26px;
+  margin: 10px 0;
+  color: var(--muted);
+}
+.checklist li::before{
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+/* Cards */
+.cards{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 16px;
+}
+.card{
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  transition: transform .15s ease, border-color .15s ease, background .15s ease;
+}
+.card:hover{
+  transform: translateY(-2px);
+  border-color: rgba(217,178,95,0.28);
+  background: linear-gradient(135deg, rgba(217,178,95,0.06), transparent 45%), var(--panel);
+}
+.card h3{
+  margin: 0 0 8px;
+  font-family: Montserrat, Inter, sans-serif;
+}
+.mini{
+  margin: 14px 0 18px;
+  padding-left: 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.text-link{
+  color: var(--gold);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 13px;
+}
+.text-link:hover{ text-decoration: underline; }
+
+/* Transformations */
+.transforms{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 14px;
+}
+.transform{
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.transform__img{
+  height: 220px;
+  display:grid; place-items:center;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border-bottom: 1px solid var(--border);
+}
+.transform__img.placeholder span{
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.transform__text{
+  padding: 14px 16px 18px;
+  display:flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.transform__text strong{
+  font-family: Montserrat, Inter, sans-serif;
+}
+.transform__text span{
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Timeline */
+.timeline{
+  list-style:none;
+  padding: 0;
+  margin: 18px 0 0;
+  display:grid;
+  gap: 12px;
+}
+.timeline li{
+  display:flex;
+  gap: 10px;
+  align-items:flex-start;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border);
+  padding: 12px 12px;
+  border-radius: var(--radius-sm);
+}
+.t-dot{
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--gold);
+  margin-top: 6px;
+}
+
+/* Quote block */
+.quote{
+  position: relative;
+  background: linear-gradient(135deg, rgba(217,178,95,0.08), rgba(255,255,255,0.02)), var(--panel);
+  border: 1px solid rgba(217,178,95,0.25);
+  border-radius: var(--radius);
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+.quote p{
+  margin: 0 0 8px;
+  font-size: 22px;
+  line-height: 1.25;
+  font-family: Montserrat, Inter, sans-serif;
+  font-weight: 700;
+}
+.quote__bar{
+  position:absolute;
+  right: 18px; bottom: 18px;
+  width: 48px; height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
+
+/* Pricing */
+.pricing{
+  display:grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+.price{
+  position: relative;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+.price__head h3{
+  margin: 0 0 4px;
+  font-family: Montserrat, Inter, sans-serif;
+}
+.price__value{
+  display:flex;
+  align-items:flex-end;
+  gap: 6px;
+  margin: 14px 0 16px;
+}
+.currency{
+  font-size: 12px;
+  color: var(--muted);
+}
+.amount{
+  font-size: 34px;
+  font-family: Montserrat, Inter, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.period{
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.price ul{
+  margin: 0 0 18px;
+  padding-left: 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.price--featured{
+  border-color: rgba(217,178,95,0.4);
+  background:
+    linear-gradient(135deg, rgba(217,178,95,0.10), transparent 45%),
+    var(--panel);
+  transform: translateY(-2px);
+}
+.badge{
+  position:absolute;
+  top: 14px; right: 14px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #0b0c0f;
+  background: linear-gradient(135deg, var(--gold), var(--gold-2));
+}
+
+/* Contact */
+.contact-cards{
+  display:grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 18px;
+}
+.contact-card{
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+.contact-card strong{ display:block; }
+
+.form{
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+.form label{
+  display:block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.form input,
+.form select,
+.form textarea{
+  width: 100%;
+  margin-top: 6px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 14px;
+  outline: none;
+}
+.form textarea{ resize: vertical; min-height: 120px; }
+.form input:focus,
+.form select:focus,
+.form textarea:focus{
+  border-color: rgba(217,178,95,0.55);
+  box-shadow: var(--focus);
+}
+
+/* Footer */
+.footer{
+  padding: 36px 0 50px;
+  border-top: 1px solid var(--border);
+}
+.footer__inner{
+  display:grid;
+  grid-template-columns: 1.2fr 1fr 1.2fr;
+  gap: 18px;
+  align-items:center;
+}
+.footer__brand{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+}
+.footer__links{
+  display:flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content:center;
+}
+.footer__links a{
+  color: var(--muted);
+  text-decoration:none;
+  font-size: 12px;
+}
+.footer__links a:hover{ color: var(--text); }
+.footer__legal{
+  display:flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  text-align:right;
+}
+
+/* To top */
+.to-top{
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 44px; height: 44px;
+  border-radius: 12px;
+  border: 1px solid rgba(217,178,95,0.35);
+  background: rgba(10,12,16,0.85);
+  color: var(--text);
+  cursor:pointer;
+  display: grid; place-items:center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(6px);
+  transition: opacity .2s ease, transform .2s ease;
+}
+.to-top.is-visible{
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 1100px){
+  .hero__grid{ grid-template-columns: 1fr; }
+  .hero__visual{ min-height: 360px; }
+  .hero__image{ height: 360px; }
+}
+@media (max-width: 980px){
+  .cards, .pricing, .transforms{
+    grid-template-columns: 1fr 1fr;
+  }
+  .grid-2{ grid-template-columns: 1fr; }
+  .footer__inner{
+    grid-template-columns: 1fr;
+    text-align:center;
+  }
+  .footer__brand{ justify-content:center; }
+  .footer__legal{ text-align:center; }
+}
+@media (max-width: 760px){
+  .topbar__links{ display:none; }
+
+  .nav{
+    top: 0; /* mobileon egyszerűbb sticky */
+  }
+
+  .nav__toggle{ display:block; }
+  .nav__menu{
+    position: absolute;
+    right: 4vw;
+    top: 64px;
+    width: min(320px, 92vw);
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px;
+    display:none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    box-shadow: var(--shadow);
+  }
+  .nav__menu a{
+    padding: 10px 10px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.02);
+  }
+  .nav__menu a.btn{
+    color: #0b0c0f;
+    background: linear-gradient(135deg, var(--gold), var(--gold-2));
+  }
+  .nav__menu.is-open{ display:flex; }
+
+  .hero__stats{
+    grid-template-columns: 1fr;
+  }
+
+  .cards, .pricing, .transforms{
+    grid-template-columns: 1fr;
+  }
+}
+Te küldted
+// Mobile nav toggle
+const toggle = document.querySelector(".nav__toggle");
+const menu = document.querySelector(".nav__menu");
+
+if (toggle && menu) {
+  toggle.addEventListener("click", () => {
+    const isOpen = menu.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  // Close menu on link click (mobile)
+  menu.querySelectorAll("a").forEach(a => {
+    a.addEventListener("click", () => {
+      if (menu.classList.contains("is-open")) {
+        menu.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  });
+
+  // Close menu on outside click
+  document.addEventListener("click", (e) => {
+    const within = menu.contains(e.target) || toggle.contains(e.target);
+    if (!within && menu.classList.contains("is-open")) {
+      menu.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+    }
+  });
+}
+
+// Year in footer
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+// Fake submit handler for demo form
+const fakeSubmit = document.getElementById("fakeSubmit");
+if (fakeSubmit) {
+  fakeSubmit.addEventListener("click", () => {
+    const form = fakeSubmit.closest("form");
+    const data = new FormData(form);
+
+    const name = (data.get("name") || "").toString().trim();
+    const email = (data.get("email") || "").toString().trim();
+    const goal = (data.get("goal") || "").toString().trim();
+    const message = (data.get("message") || "").toString().trim();
+
+    const parts = [
+      "Szia Józsi!",
+      "",
+      "Szeretnék érdeklődni az együttműködésről.",
+      name ? Név: ${name} : null,
+      email ? Email: ${email} : null,
+      goal ? Cél: ${goal} : null,
+      message ? Megjegyzés: ${message} : null,
+      "",
+      "Köszi!"
+    ].filter(Boolean);
+
+    const mailBody = encodeURIComponent(parts.join("\n"));
+    const subject = encodeURIComponent("Coaching érdeklődés");
+
+    // Ide beírhatod a saját emailedet:
+    const to = "ide@majd.teheted.hu";
+
+    // Megnyit egy előkészített emailt a felhasználónál
+    window.location.href = mailto:${to}?subject=${subject}&body=${mailBody};
+  });
+}
+
+// Back to top button
+const toTop = document.getElementById("toTop");
+const onScroll = () => {
+  if (!toTop) return;
+  if (window.scrollY > 500) toTop.classList.add("is-visible");
+  else toTop.classList.remove("is-visible");
+};
+window.addEventListener("scroll", onScroll);
+onScroll();
+
+if (toTop) {
+  toTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+}
